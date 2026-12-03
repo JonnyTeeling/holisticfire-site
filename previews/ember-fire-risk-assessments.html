@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fire Risk Assessment — Concept A | Holistic Fire Safety</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--orange:#E0590F;--orange-soft:#E07840;--ink:#0E0F10;--paper:#FFFFFF;--grey:#6B7076;--line:#ECECEA}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',sans-serif;color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased}
+.disp{font-family:'Anton',sans-serif;text-transform:uppercase;line-height:.95;letter-spacing:.01em;font-weight:400}
+img{display:block} a{text-decoration:none;color:inherit}
+.wrap{max-width:1280px;margin:0 auto;padding:0 5vw}
+.concept-tag{position:fixed;bottom:16px;left:16px;z-index:99;background:var(--ink);color:#fff;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:8px 14px;border-radius:999px;opacity:.85}
+.concept-tag span{color:var(--orange-soft)}
+header{position:sticky;top:0;z-index:50;background:var(--paper);border-bottom:1px solid var(--line)}
+nav{max-width:1280px;margin:0 auto;padding:14px 5vw;display:flex;align-items:center;justify-content:space-between}
+nav img{height:44px}
+nav ul{display:flex;gap:28px;list-style:none;align-items:center;font-size:14px;font-weight:600}
+nav a:hover{color:var(--orange)}
+.btn{display:inline-block;background:var(--orange);color:#fff;font-weight:700;font-size:13px;letter-spacing:.08em;text-transform:uppercase;padding:13px 26px;border-radius:999px;transition:background .2s;border:none;cursor:pointer}
+.btn:hover{background:var(--ink);color:#fff}
+.btn.inv{background:#fff;color:var(--ink)} .btn.inv:hover{background:var(--ink);color:#fff}
+.btn.dark{background:var(--ink)} .btn.dark:hover{background:var(--orange)}
+.kicker{font-size:12px;font-weight:700;letter-spacing:.22em;text-transform:uppercase}
+.page-head{background:var(--orange);color:#fff;padding:12vh 0 9vh}
+.page-head .kicker{color:var(--ink);margin-bottom:20px;display:block}
+.page-head h1{font-size:clamp(2.8rem,6.6vw,5.8rem);color:#fff}
+.page-head h1 em{font-style:normal;color:var(--ink)}
+.page-head p{max-width:36em;margin-top:24px;font-size:15px;line-height:1.65;font-weight:500}
+h2.disp{font-size:clamp(2.2rem,4.6vw,3.8rem)} h2 .o{color:var(--orange)}
+.svc-index{border-top:2px solid var(--ink)}
+.svc-row{display:grid;grid-template-columns:70px 1fr auto;align-items:center;gap:20px;padding:26px 6px;border-bottom:2px solid var(--ink);transition:background .15s,color .15s}
+.svc-row .num{font-family:'Anton';font-size:15px;color:var(--grey)}
+.svc-row .name{font-family:'Anton';text-transform:uppercase;font-size:clamp(1.3rem,2.6vw,2.1rem)}
+.svc-row .arrow{font-size:22px;transition:transform .2s}
+.svc-row:hover{background:var(--orange);color:#fff}
+.svc-row:hover .num{color:#fff} .svc-row:hover .arrow{transform:translateX(6px)}
+.statband{background:var(--ink);color:#fff}
+.statband .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:2vw;padding-top:54px;padding-bottom:54px}
+.stat .disp{font-size:clamp(2rem,3.6vw,3.2rem);color:var(--orange-soft)}
+.stat p{font-size:13px;margin-top:8px;color:#B9BEC4;font-weight:500}
+.cta{background:var(--orange);color:#fff;padding:90px 0}
+.cta .wrap{display:flex;align-items:center;justify-content:space-between;gap:30px;flex-wrap:wrap}
+.cta h2{color:#fff;max-width:14em}
+footer{background:var(--ink);color:#9AA0A6;padding:54px 0;font-size:13px}
+footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:center}
+footer img{height:40px} footer a:hover{color:#fff}
+@media(max-width:760px){nav ul li:not(:last-child){display:none}.statband .wrap{grid-template-columns:1fr;gap:26px}}
+
+.svc-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:5vw;padding:90px 0;align-items:start}
+.svc-lede{font-size:clamp(1.15rem,1.9vw,1.5rem);line-height:1.5;font-weight:600;margin-bottom:26px}
+.svc-body p{font-size:15.5px;line-height:1.75;color:#3A4046}
+.facts{background:var(--ink);color:#fff;padding:36px}
+.facts .kicker{color:var(--orange-soft)}
+.facts h3{font-family:'Anton';text-transform:uppercase;font-size:1.6rem;margin:10px 0 18px}
+.facts ul{list-style:none;margin:0 0 26px}
+.facts li{padding:12px 0;border-bottom:1px solid #26292E;font-size:14px;line-height:1.5;color:#C8CCD1}
+.facts li strong{color:var(--orange-soft)}
+.more-wrap{padding:0 0 100px}
+@media(max-width:760px){.svc-grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<div class="concept-tag">Concept <span>A — Ember</span></div>
+<header>
+  <nav>
+    <a href="/previews/reskin-a.html"><img src="/assets/logo-colour.svg" alt="Holistic Fire Safety"></a>
+    <ul>
+      <li><a href="/previews/ember-services.html">Services</a></li>
+      <li><a href="/previews/ember-case-studies.html">Case Studies</a></li>
+      <li><a href="/testimonials.html">Testimonials</a></li>
+      <li><a href="/news/">News</a></li>
+      <li><a href="/about.html">About</a></li>
+      <li><a class="btn" href="/previews/ember-contact.html">Get in Touch</a></li>
+    </ul>
+  </nav>
+</header>
+
+
+<section class="page-head">
+  <div class="wrap">
+    <span class="kicker">Our Services &middot; 01</span>
+    <h1 class="disp">Fire Risk <em>Assessment</em></h1>
+  </div>
+</section>
+<section><div class="wrap svc-grid">
+  <div class="svc-body">
+    <p class="svc-lede">A fire risk assessment is the foundation of a robust fire safety strategy, identifying hazards and ensuring compliance with legal regulations.</p>
+    <p>Our qualified assessors conduct thorough evaluations, examining fire risks, escape routes, safety equipment, and management procedures. We provide clear, actionable reports outlining necessary improvements to enhance fire safety. Whether for residential, commercial, or industrial properties, our assessments help clients meet their legal responsibilities and create safer environments.</p>
+    <p style="margin-top:30px"><a class="btn" href="/previews/ember-contact.html">Book a Fire Risk Assessment</a></p>
+  </div>
+  <aside class="facts">
+    <span class="kicker">Proven in Practice</span>
+    <h3>Hull City Council</h3>
+    <ul>
+      <li><strong>23</strong> Type 4 FRAs across all high-rise residential buildings</li>
+      <li><strong>915</strong> fire stopping installations in one high-rise pilot</li>
+      <li>Specifications developed with design teams to RIBA stages</li>
+    </ul>
+    <a class="btn" href="/case-studies/hull-city-council-fire-risk-assessments.html">Read the Case Study &rarr;</a>
+  </aside>
+</div></section>
+<section class="more-wrap"><div class="wrap">
+  <h2 class="disp" style="margin-bottom:38px">More <span class="o">services</span></h2>
+  <div class="svc-index"><a class="svc-row" href="/previews/ember-fire-risk-assessments.html"><span class="num">01</span><span class="name">Fire Risk Assessments</span><span class="arrow">&rarr;</span></a>
+<a class="svc-row" href="/services/fire-door-inspections.html"><span class="num">02</span><span class="name">Fire Door Inspections</span><span class="arrow">&rarr;</span></a>
+<a class="svc-row" href="/services/fire-door-installation-remediation.html"><span class="num">03</span><span class="name">Fire Door Installation &amp; Remediation</span><span class="arrow">&rarr;</span></a>
+<a class="svc-row" href="/services/fire-stopping-sealing.html"><span class="num">04</span><span class="name">Fire Stopping &amp; Sealing</span><span class="arrow">&rarr;</span></a>
+<a class="svc-row" href="/services/compartmentation-surveys.html"><span class="num">05</span><span class="name">Compartmentation Surveys</span><span class="arrow">&rarr;</span></a>
+<a class="svc-row" href="/services/fire-safety-consultancy.html"><span class="num">06</span><span class="name">Fire Safety Consultancy</span><span class="arrow">&rarr;</span></a>
+<a class="svc-row" href="/services/reactive-works.html"><span class="num">07</span><span class="name">Reactive Works</span><span class="arrow">&rarr;</span></a></div>
+</div></section>
+<section class="cta">
+  <div class="wrap">
+    <h2 class="disp">Talk to us about fire risk assessments</h2>
+    <a class="btn inv" href="/previews/ember-contact.html">Get in Touch</a>
+  </div>
+</section>
+
+
+<footer>
+  <div class="wrap">
+    <img src="/assets/logo-white.svg" alt="Holistic Fire Safety">
+    <p>Unit 10B, Humber Bridge Ind Est, Harrier Road, Barton-Upon-Humber, DN18 5RP</p>
+    <p><a href="tel:01652317316">01652 317316</a> &middot; <a href="mailto:customer@holisticfire.com">customer@holisticfire.com</a></p>
+  </div>
+</footer>
+
+</body>
+</html>

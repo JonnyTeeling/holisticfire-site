@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arawak Walton — Concept A | Holistic Fire Safety</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--orange:#E0590F;--orange-soft:#E07840;--ink:#0E0F10;--paper:#FFFFFF;--grey:#6B7076;--line:#ECECEA}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',sans-serif;color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased}
+.disp{font-family:'Anton',sans-serif;text-transform:uppercase;line-height:.95;letter-spacing:.01em;font-weight:400}
+img{display:block} a{text-decoration:none;color:inherit}
+.wrap{max-width:1280px;margin:0 auto;padding:0 5vw}
+.concept-tag{position:fixed;bottom:16px;left:16px;z-index:99;background:var(--ink);color:#fff;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:8px 14px;border-radius:999px;opacity:.85}
+.concept-tag span{color:var(--orange-soft)}
+header{position:sticky;top:0;z-index:50;background:var(--paper);border-bottom:1px solid var(--line)}
+nav{max-width:1280px;margin:0 auto;padding:14px 5vw;display:flex;align-items:center;justify-content:space-between}
+nav img{height:44px}
+nav ul{display:flex;gap:28px;list-style:none;align-items:center;font-size:14px;font-weight:600}
+nav a:hover{color:var(--orange)}
+.btn{display:inline-block;background:var(--orange);color:#fff;font-weight:700;font-size:13px;letter-spacing:.08em;text-transform:uppercase;padding:13px 26px;border-radius:999px;transition:background .2s;border:none;cursor:pointer}
+.btn:hover{background:var(--ink);color:#fff}
+.btn.inv{background:#fff;color:var(--ink)} .btn.inv:hover{background:var(--ink);color:#fff}
+.btn.dark{background:var(--ink)} .btn.dark:hover{background:var(--orange)}
+.kicker{font-size:12px;font-weight:700;letter-spacing:.22em;text-transform:uppercase}
+.page-head{background:var(--orange);color:#fff;padding:12vh 0 9vh}
+.page-head .kicker{color:var(--ink);margin-bottom:20px;display:block}
+.page-head h1{font-size:clamp(2.8rem,6.6vw,5.8rem);color:#fff}
+.page-head h1 em{font-style:normal;color:var(--ink)}
+.page-head p{max-width:36em;margin-top:24px;font-size:15px;line-height:1.65;font-weight:500}
+h2.disp{font-size:clamp(2.2rem,4.6vw,3.8rem)} h2 .o{color:var(--orange)}
+.svc-index{border-top:2px solid var(--ink)}
+.svc-row{display:grid;grid-template-columns:70px 1fr auto;align-items:center;gap:20px;padding:26px 6px;border-bottom:2px solid var(--ink);transition:background .15s,color .15s}
+.svc-row .num{font-family:'Anton';font-size:15px;color:var(--grey)}
+.svc-row .name{font-family:'Anton';text-transform:uppercase;font-size:clamp(1.3rem,2.6vw,2.1rem)}
+.svc-row .arrow{font-size:22px;transition:transform .2s}
+.svc-row:hover{background:var(--orange);color:#fff}
+.svc-row:hover .num{color:#fff} .svc-row:hover .arrow{transform:translateX(6px)}
+.statband{background:var(--ink);color:#fff}
+.statband .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:2vw;padding-top:54px;padding-bottom:54px}
+.stat .disp{font-size:clamp(2rem,3.6vw,3.2rem);color:var(--orange-soft)}
+.stat p{font-size:13px;margin-top:8px;color:#B9BEC4;font-weight:500}
+.cta{background:var(--orange);color:#fff;padding:90px 0}
+.cta .wrap{display:flex;align-items:center;justify-content:space-between;gap:30px;flex-wrap:wrap}
+.cta h2{color:#fff;max-width:14em}
+footer{background:var(--ink);color:#9AA0A6;padding:54px 0;font-size:13px}
+footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:center}
+footer img{height:40px} footer a:hover{color:#fff}
+@media(max-width:760px){nav ul li:not(:last-child){display:none}.statband .wrap{grid-template-columns:1fr;gap:26px}}
+
+.cshead{background:var(--ink);color:#fff;padding:12vh 0 0}
+.cshead .kicker{color:var(--orange-soft);display:block;margin-bottom:20px}
+.cshead h1{font-size:clamp(2.8rem,6.4vw,5.6rem);color:#fff}
+.cshead p{max-width:36em;margin:22px 0 0;color:#B9BEC4;font-size:15px;line-height:1.65}
+.cshead .statrow{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:60px;border-top:1px solid #26292E}
+.cshead .statrow div{padding:30px 26px 36px;border-left:1px solid #26292E}
+.cshead .statrow div:first-child{border-left:none}
+.cshead .statrow .disp{font-size:2.2rem;color:var(--orange-soft)}
+.cshead .statrow p{font-size:12.5px;margin:8px 0 0;max-width:20em}
+.csgrid{display:grid;grid-template-columns:1.25fr .75fr;gap:5vw;padding:90px 0;align-items:start}
+.csbody h2{font-family:'Anton';text-transform:uppercase;font-size:1.9rem;margin:40px 0 16px}
+.csbody h2:first-child{margin-top:0}
+.csbody h3{font-size:15px;font-weight:700;color:var(--orange);text-transform:uppercase;letter-spacing:.06em;margin:24px 0 8px}
+.csbody p,.csbody li{font-size:15px;line-height:1.75;color:#3A4046}
+.csbody ul{padding-left:20px;margin:8px 0}
+.outcome{background:var(--ink);color:#fff;padding:36px;margin-top:44px}
+.outcome h2{color:var(--orange-soft);margin-top:0}
+.outcome li{color:#C8CCD1}
+.csquote{font-family:'Anton';text-transform:uppercase;font-size:1.5rem;line-height:1.2;margin-top:44px;border-top:4px solid var(--orange);padding-top:24px}
+.aside{position:sticky;top:90px}
+.aside img{width:100%;aspect-ratio:4/3;object-fit:cover;margin-bottom:0}
+.facts{background:var(--orange);color:#fff;padding:32px}
+.facts .flabel{font-size:11px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--ink);margin-top:16px}
+.facts .fval{font-weight:700;font-size:15px;margin-top:3px}
+.facts h3{font-family:'Anton';text-transform:uppercase;font-size:1.4rem}
+.nextcase{display:block;background:var(--ink);color:#fff;padding:54px 5vw;transition:background .2s}
+.nextcase:hover{background:var(--orange)}
+.nextcase .inner{max-width:1280px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+.nextcase .lbl{font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--orange-soft)}
+.nextcase:hover .lbl{color:#fff}
+.nextcase .nm{font-family:'Anton';text-transform:uppercase;font-size:2rem}
+@media(max-width:760px){.csgrid{grid-template-columns:1fr}.cshead .statrow{grid-template-columns:1fr}.cshead .statrow div{border-left:none;border-top:1px solid #26292E}}
+</style>
+</head>
+<body>
+
+<div class="concept-tag">Concept <span>A — Ember</span></div>
+<header>
+  <nav>
+    <a href="/previews/reskin-a.html"><img src="/assets/logo-colour.svg" alt="Holistic Fire Safety"></a>
+    <ul>
+      <li><a href="/previews/ember-services.html">Services</a></li>
+      <li><a href="/previews/ember-case-studies.html">Case Studies</a></li>
+      <li><a href="/testimonials.html">Testimonials</a></li>
+      <li><a href="/news/">News</a></li>
+      <li><a href="/about.html">About</a></li>
+      <li><a class="btn" href="/previews/ember-contact.html">Get in Touch</a></li>
+    </ul>
+  </nav>
+</header>
+
+
+<section class="cshead">
+  <div class="wrap">
+    <span class="kicker">Case Study &middot; Compartmentation Surveys</span>
+    <h1 class="disp">Arawak Walton</h1>
+    <p>Compartmentation surveys across independent living schemes, providing clarity and reassurance.</p>
+    <div class="statrow">
+      <div><span class="disp">7</span><p>Independent living schemes surveyed &mdash; one initial, six commissioned after</p></div>
+      <div><span class="disp">Bolster</span><p>Digital platform used to record findings and pinpoint defect locations</p></div>
+      <div><span class="disp">PDF</span><p>Comprehensive reports with clear scope details for management and contractors</p></div>
+    </div>
+  </div>
+</section>
+<section><div class="wrap csgrid">
+  <article class="csbody">
+    <h2>Project Overview</h2>
+    <p>Arawak Walton engaged Holistic Fire Safety to conduct an initial compartmentation survey at an independent living scheme for over-55s in Manchester. This was prompted by concerns raised by a previous contractor. Holistic&rsquo;s thorough and professional approach provided clarity and reassurance through a validation site meeting and multiple consultation calls.</p>
+    <h2>Key Deliverables</h2>
+    <h3>Initial &amp; Expanded Surveys</h3>
+    <ul><li>Conducted an initial compartmentation survey at one independent living scheme.</li><li>Due to high-quality assessment, commissioned to carry out six additional surveys across Arawak Walton&rsquo;s independent living schemes.</li></ul>
+    <h3>Survey Objectives</h3>
+    <ul><li>Assessed fire separation between flats, common areas, and ancillary spaces.</li><li>Identified potential routes for heat and smoke transfer.</li></ul>
+    <h3>Survey Documentation &amp; Compliance</h3>
+    <ul><li>Utilized Bolster Systems, a digital platform, to record findings and pinpoint defect locations.</li><li>Generated comprehensive PDF reports, providing clear scope details for senior management and contractors.</li></ul>
+    <h3>Detailed Reporting &amp; Remediation Recommendations</h3>
+    <ul><li>Mapped each penetration onto building layout plans.</li><li>Documented the surface, substrate, and size of each opening.</li><li>Recommended appropriate remediation materials aligned with building regulations and manufacturer-tested solutions (Protecta and others).</li></ul>
+    <div class="outcome">
+      <h2>Outcome &amp; Impact</h2>
+      <ul><li>Provided clear, actionable insights into fire safety compliance.</li><li>Enabled senior management to make informed decisions on fire safety improvements.</li><li>Ensured contractors had precise, well-documented scopes of work.</li><li>Strengthened fire safety strategies across independent living schemes.</li><li>Increased confidence in regulatory compliance and overall resident safety.</li></ul>
+    </div>
+    <p class="csquote">Holistic Fire Safety&rsquo;s expertise, attention to detail, and methodical approach have been instrumental in enhancing fire safety across Arawak Walton&rsquo;s properties, ensuring compliance and resident protection.</p>
+  </article>
+  <aside class="aside">
+    <img src="/assets/img/cs-arawak.jpg" alt="Compartmentation surveys for Arawak Walton">
+    <div class="facts">
+      <h3>At a Glance</h3>
+      <p class="flabel">Client</p><p class="fval">Arawak Walton</p>
+      <p class="flabel">Our Role</p><p class="fval">Fire Safety Consultant &amp; Compartmentation Survey Specialist</p>
+      <p class="flabel">Setting</p><p class="fval">Independent living scheme for over-55s in Manchester</p>
+    </div>
+  </aside>
+</div></section>
+<a class="nextcase" href="/case-studies/dimensions-reactive-works.html">
+  <span class="inner"><span><span class="lbl">Next Case Study</span><br><span class="nm">Dimensions &mdash; Reactive Works</span></span><span style="font-size:2rem">&rarr;</span></span>
+</a>
+
+
+<footer>
+  <div class="wrap">
+    <img src="/assets/logo-white.svg" alt="Holistic Fire Safety">
+    <p>Unit 10B, Humber Bridge Ind Est, Harrier Road, Barton-Upon-Humber, DN18 5RP</p>
+    <p><a href="tel:01652317316">01652 317316</a> &middot; <a href="mailto:customer@holisticfire.com">customer@holisticfire.com</a></p>
+  </div>
+</footer>
+
+</body>
+</html>

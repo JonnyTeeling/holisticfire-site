@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact — Concept A | Holistic Fire Safety</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--orange:#E0590F;--orange-soft:#E07840;--ink:#0E0F10;--paper:#FFFFFF;--grey:#6B7076;--line:#ECECEA}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',sans-serif;color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased}
+.disp{font-family:'Anton',sans-serif;text-transform:uppercase;line-height:.95;letter-spacing:.01em;font-weight:400}
+img{display:block} a{text-decoration:none;color:inherit}
+.wrap{max-width:1280px;margin:0 auto;padding:0 5vw}
+.concept-tag{position:fixed;bottom:16px;left:16px;z-index:99;background:var(--ink);color:#fff;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:8px 14px;border-radius:999px;opacity:.85}
+.concept-tag span{color:var(--orange-soft)}
+header{position:sticky;top:0;z-index:50;background:var(--paper);border-bottom:1px solid var(--line)}
+nav{max-width:1280px;margin:0 auto;padding:14px 5vw;display:flex;align-items:center;justify-content:space-between}
+nav img{height:44px}
+nav ul{display:flex;gap:28px;list-style:none;align-items:center;font-size:14px;font-weight:600}
+nav a:hover{color:var(--orange)}
+.btn{display:inline-block;background:var(--orange);color:#fff;font-weight:700;font-size:13px;letter-spacing:.08em;text-transform:uppercase;padding:13px 26px;border-radius:999px;transition:background .2s;border:none;cursor:pointer}
+.btn:hover{background:var(--ink);color:#fff}
+.btn.inv{background:#fff;color:var(--ink)} .btn.inv:hover{background:var(--ink);color:#fff}
+.btn.dark{background:var(--ink)} .btn.dark:hover{background:var(--orange)}
+.kicker{font-size:12px;font-weight:700;letter-spacing:.22em;text-transform:uppercase}
+.page-head{background:var(--orange);color:#fff;padding:12vh 0 9vh}
+.page-head .kicker{color:var(--ink);margin-bottom:20px;display:block}
+.page-head h1{font-size:clamp(2.8rem,6.6vw,5.8rem);color:#fff}
+.page-head h1 em{font-style:normal;color:var(--ink)}
+.page-head p{max-width:36em;margin-top:24px;font-size:15px;line-height:1.65;font-weight:500}
+h2.disp{font-size:clamp(2.2rem,4.6vw,3.8rem)} h2 .o{color:var(--orange)}
+.svc-index{border-top:2px solid var(--ink)}
+.svc-row{display:grid;grid-template-columns:70px 1fr auto;align-items:center;gap:20px;padding:26px 6px;border-bottom:2px solid var(--ink);transition:background .15s,color .15s}
+.svc-row .num{font-family:'Anton';font-size:15px;color:var(--grey)}
+.svc-row .name{font-family:'Anton';text-transform:uppercase;font-size:clamp(1.3rem,2.6vw,2.1rem)}
+.svc-row .arrow{font-size:22px;transition:transform .2s}
+.svc-row:hover{background:var(--orange);color:#fff}
+.svc-row:hover .num{color:#fff} .svc-row:hover .arrow{transform:translateX(6px)}
+.statband{background:var(--ink);color:#fff}
+.statband .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:2vw;padding-top:54px;padding-bottom:54px}
+.stat .disp{font-size:clamp(2rem,3.6vw,3.2rem);color:var(--orange-soft)}
+.stat p{font-size:13px;margin-top:8px;color:#B9BEC4;font-weight:500}
+.cta{background:var(--orange);color:#fff;padding:90px 0}
+.cta .wrap{display:flex;align-items:center;justify-content:space-between;gap:30px;flex-wrap:wrap}
+.cta h2{color:#fff;max-width:14em}
+footer{background:var(--ink);color:#9AA0A6;padding:54px 0;font-size:13px}
+footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:center}
+footer img{height:40px} footer a:hover{color:#fff}
+@media(max-width:760px){nav ul li:not(:last-child){display:none}.statband .wrap{grid-template-columns:1fr;gap:26px}}
+
+.cgrid{display:grid;grid-template-columns:1.1fr .9fr;gap:5vw;padding:90px 0;align-items:start}
+form.contact{display:grid;gap:18px}
+form.contact label{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;display:grid;gap:8px;color:var(--ink)}
+form.contact input,form.contact select,form.contact textarea{font:500 15px 'Inter',sans-serif;padding:14px;border:2px solid var(--ink);background:#fff;width:100%}
+form.contact input:focus,form.contact select:focus,form.contact textarea:focus{outline:none;border-color:var(--orange)}
+.details{background:var(--ink);color:#fff;padding:40px}
+.details h2{font-family:'Anton';text-transform:uppercase;font-size:1.7rem;margin-bottom:22px}
+.details p{font-size:14.5px;line-height:1.8;color:#C8CCD1}
+.details a{color:var(--orange-soft);font-weight:600}
+.details .big{font-family:'Anton';font-size:1.8rem;color:#fff;display:block;margin:4px 0 14px}
+@media(max-width:760px){.cgrid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<div class="concept-tag">Concept <span>A — Ember</span></div>
+<header>
+  <nav>
+    <a href="/previews/reskin-a.html"><img src="/assets/logo-colour.svg" alt="Holistic Fire Safety"></a>
+    <ul>
+      <li><a href="/previews/ember-services.html">Services</a></li>
+      <li><a href="/previews/ember-case-studies.html">Case Studies</a></li>
+      <li><a href="/testimonials.html">Testimonials</a></li>
+      <li><a href="/news/">News</a></li>
+      <li><a href="/about.html">About</a></li>
+      <li><a class="btn" href="/previews/ember-contact.html">Get in Touch</a></li>
+    </ul>
+  </nav>
+</header>
+
+
+<section class="page-head">
+  <div class="wrap">
+    <span class="kicker">Get in Touch</span>
+    <h1 class="disp">Contact <em>us</em></h1>
+    <p>If you'd like to explore how the team of experts at Holistic Fire Safety can help you, please get in touch.</p>
+  </div>
+</section>
+<section><div class="wrap cgrid">
+  <form class="contact" name="contact" method="POST" data-netlify="true">
+    <input type="hidden" name="form-name" value="contact">
+    <label>Name<input type="text" name="name" required autocomplete="name"></label>
+    <label>Organisation<input type="text" name="organisation" autocomplete="organization"></label>
+    <label>Email<input type="email" name="email" required autocomplete="email"></label>
+    <label>Phone<input type="tel" name="phone" autocomplete="tel"></label>
+    <label>What do you need help with?
+      <select name="service">
+        <option>Fire Risk Assessment</option><option>Fire Door Inspections</option>
+        <option>Fire Door Installation &amp; Remediation</option><option>Fire Stopping &amp; Sealing</option>
+        <option>Compartmentation Survey</option><option>Fire Safety Consultancy</option>
+        <option>Reactive Works</option><option>Something else</option>
+      </select>
+    </label>
+    <label>Message<textarea name="message" rows="5" required></textarea></label>
+    <button class="btn" type="submit" style="justify-self:start">Send Message</button>
+  </form>
+  <div class="details">
+    <h2>Details</h2>
+    <p>Phone<span class="big"><a href="tel:01652317316" style="color:#fff">01652 317316</a></span>
+    Email<span class="big" style="font-size:1.3rem"><a href="mailto:customer@holisticfire.com" style="color:#fff">customer@holisticfire.com</a></span>
+    Address<br>Holistic Fire Safety Ltd, Unit 10B, Humber Bridge Ind Est, Harrier Road, Barton-Upon-Humber, DN18 5RP</p>
+    <p style="margin-top:18px">Based in Lincolnshire &amp; Yorkshire &mdash; working nationwide across social housing, local authorities, healthcare, education and commercial settings.</p>
+  </div>
+</div></section>
+
+
+<footer>
+  <div class="wrap">
+    <img src="/assets/logo-white.svg" alt="Holistic Fire Safety">
+    <p>Unit 10B, Humber Bridge Ind Est, Harrier Road, Barton-Upon-Humber, DN18 5RP</p>
+    <p><a href="tel:01652317316">01652 317316</a> &middot; <a href="mailto:customer@holisticfire.com">customer@holisticfire.com</a></p>
+  </div>
+</footer>
+
+</body>
+</html>
