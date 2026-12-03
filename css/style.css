@@ -85,7 +85,9 @@ header.site{position:sticky;top:0;z-index:50;background:var(--paper);border-bott
 .plate .more{font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
 .plate:hover{background:var(--orange);border-color:var(--orange);color:#fff;transform:none}
 .plate:hover .num,.plate:hover .tag,.plate:hover p,.plate:hover h3{color:#fff}
-.urgent-plate{margin-top:20px;display:flex;justify-content:space-between;align-items:center;gap:26px;background:var(--ink);color:#fff;padding:30px 34px;flex-wrap:wrap;transition:background .15s}
+
+.compartment:has(.urgent-plate){padding-bottom:48px}
+.urgent-plate{margin-top:48px;display:flex;justify-content:space-between;align-items:center;gap:26px;background:var(--ink);color:#fff;padding:30px 34px;flex-wrap:wrap;transition:background .15s}
 .urgent-plate h3{font-size:1.5rem}
 .urgent-plate p{color:#B9BEC4;font-size:13.5px;margin-top:6px;max-width:46em;font-weight:500}
 .urgent-plate:hover{background:#1C1E21}
