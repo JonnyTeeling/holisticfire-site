@@ -94,6 +94,21 @@ footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;
 footer img{height:40px}
 footer a:hover{color:#fff}
 
+
+.plate-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.plate{border:2px solid var(--ink);padding:26px 24px 22px;display:flex;flex-direction:column;gap:12px;position:relative;transition:all .15s}
+.plate .num{font-family:'Anton';font-size:15px;color:var(--orange)}
+.plate .tag{position:absolute;top:26px;right:24px;font-size:10.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--grey)}
+.plate h3{font-family:'Anton';text-transform:uppercase;font-size:1.45rem;line-height:1.02;font-weight:400}
+.plate p{font-size:13.5px;line-height:1.6;color:var(--grey);font-weight:500;flex:1}
+.plate .more{font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
+.plate:hover{background:var(--orange);border-color:var(--orange);color:#fff}
+.plate:hover .num,.plate:hover .tag,.plate:hover p{color:#fff}
+.urgent{margin-top:20px;display:flex;justify-content:space-between;align-items:center;gap:26px;background:var(--ink);color:#fff;padding:30px 34px;flex-wrap:wrap;transition:background .15s}
+.urgent h3{font-family:'Anton';text-transform:uppercase;font-size:1.5rem;font-weight:400}
+.urgent p{color:#B9BEC4;font-size:13.5px;margin-top:6px;max-width:46em;font-weight:500}
+.urgent:hover{background:#1C1E21}
+@media(max-width:760px){.plate-grid{grid-template-columns:1fr}}
 @media(max-width:760px){
  .hero-grid,.split-grid{grid-template-columns:1fr}
  .hero-img{clip-path:polygon(0 12%,100% 0,100% 100%,0 100%);min-height:40vh}
@@ -149,15 +164,18 @@ footer a:hover{color:#fff}
       <h2 class="disp">What <span class="o">we do</span></h2>
       <a class="btn" href="/previews/ember-services.html">All Services</a>
     </div>
-    <div class="svc-index">
-      <a class="svc-row" href="/previews/ember-fire-risk-assessments.html"><span class="num">01</span><span class="name">Fire Risk Assessments</span><span class="arrow">&rarr;</span></a>
-      <a class="svc-row" href="/services/fire-door-inspections.html"><span class="num">02</span><span class="name">Fire Door Inspections</span><span class="arrow">&rarr;</span></a>
-      <a class="svc-row" href="/services/fire-door-installation-remediation.html"><span class="num">03</span><span class="name">Fire Door Installation &amp; Remediation</span><span class="arrow">&rarr;</span></a>
-      <a class="svc-row" href="/services/fire-stopping-sealing.html"><span class="num">04</span><span class="name">Fire Stopping &amp; Sealing</span><span class="arrow">&rarr;</span></a>
-      <a class="svc-row" href="/services/compartmentation-surveys.html"><span class="num">05</span><span class="name">Compartmentation Surveys</span><span class="arrow">&rarr;</span></a>
-      <a class="svc-row" href="/services/fire-safety-consultancy.html"><span class="num">06</span><span class="name">Fire Safety Consultancy</span><span class="arrow">&rarr;</span></a>
-      <a class="svc-row" href="/services/reactive-works.html"><span class="num">07</span><span class="name">Reactive Works</span><span class="arrow">&rarr;</span></a>
+    <div class="plate-grid">
+      <a class="plate" href="/previews/ember-fire-risk-assessments.html"><span class="num">01</span><span class="tag">Assess</span><h3>Fire Risk Assessments</h3><p>Comprehensive FRAs across high-rise, medium-rise and complex residential portfolios, fully aligned with the RRFSO.</p><span class="more">Read more &rarr;</span></a>
+      <a class="plate" href="/services/fire-door-inspections.html"><span class="num">02</span><span class="tag">Inspect</span><h3>Fire Door Inspections</h3><p>Inspection programmes in line with the Fire Safety (England) Regulations 2022 &mdash; detailed, prioritised, actionable reports.</p><span class="more">Read more &rarr;</span></a>
+      <a class="plate" href="/services/compartmentation-surveys.html"><span class="num">03</span><span class="tag">Survey</span><h3>Compartmentation Surveys</h3><p>Thorough surveys that give you clarity on breaches, risks and remedial priorities &mdash; with validation you can trust.</p><span class="more">Read more &rarr;</span></a>
+      <a class="plate" href="/services/fire-door-installation-remediation.html"><span class="num">04</span><span class="tag">Install</span><h3>Fire Door Remediation &amp; Installation</h3><p>Certified installation and risk-based remediation that avoids unnecessary door replacements and stretches budgets further.</p><span class="more">Read more &rarr;</span></a>
+      <a class="plate" href="/services/fire-stopping-sealing.html"><span class="num">05</span><span class="tag">Protect</span><h3>Fire Stopping &amp; Fire Sealing</h3><p>Certified fire stopping and sealing works that restore compartmentation and hold fire where it starts.</p><span class="more">Read more &rarr;</span></a>
+      <a class="plate" href="/services/fire-safety-consultancy.html"><span class="num">06</span><span class="tag">Advise</span><h3>Fire Safety Consultancy</h3><p>A trusted, long-term compliance partner &mdash; planning, prioritising and delivering your fire safety strategy.</p><span class="more">Read more &rarr;</span></a>
     </div>
+    <a class="urgent" href="/services/reactive-works.html">
+      <span><h3>Need urgent reactive works?</h3><p>Damaged fire doors, failed fire stopping, compromised compartmentation &mdash; our reactive teams respond fast, nationwide.</p></span>
+      <span class="btn">Reactive Works &rarr;</span>
+    </a>
   </div>
 </section>
 
