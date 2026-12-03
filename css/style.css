@@ -173,7 +173,8 @@ header.site{position:sticky;top:0;z-index:50;background:var(--paper);border-bott
 .svc-more-head{margin-top:90px}
 
 /* ---------- Testimonials ---------- */
-.testimonial{border:2px solid var(--ink);background:#fff;padding:30px;display:flex;flex-direction:column;gap:18px}
+.testimonial{border:2px solid var(--ink);background:#fff;padding:30px;display:flex;flex-direction:column;gap:18px;margin-bottom:24px}
+.testimonial:last-child{margin-bottom:0}
 .testimonial .mark{font-family:'Anton';font-size:3rem;color:var(--orange);line-height:.6}
 .testimonial blockquote{font-size:14.5px;line-height:1.7;color:var(--body);font-weight:500;flex:1}
 .testimonial-cite{display:flex;align-items:center;gap:12px}
