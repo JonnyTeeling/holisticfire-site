@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Concept C — Night Shift | Holistic Fire Safety</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--orange:#E0590F;--amber:#F2B28C;--bg:#0B0C0E;--panel:#141619;--line:#26292E;--txt:#E8E8E6;--mut:#9BA1A8}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--txt);-webkit-font-smoothing:antialiased}
+.disp{font-family:'Oswald',sans-serif;text-transform:uppercase;line-height:1;letter-spacing:.015em;font-weight:600}
+img{display:block}
+a{text-decoration:none;color:inherit}
+.wrap{max-width:1280px;margin:0 auto;padding:0 4.5vw}
+.concept-tag{position:fixed;bottom:16px;left:16px;z-index:99;background:#fff;color:#0B0C0E;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:8px 14px;border-radius:999px;opacity:.9}
+.concept-tag span{color:var(--orange)}
+
+header{position:sticky;top:0;z-index:50;background:rgba(11,12,14,.9);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav{max-width:1280px;margin:0 auto;padding:15px 4.5vw;display:flex;justify-content:space-between;align-items:center}
+nav img{height:42px}
+nav ul{display:flex;gap:26px;list-style:none;align-items:center;font-size:13.5px;font-weight:600;color:var(--mut)}
+nav ul a:hover{color:#fff}
+.btn{display:inline-block;background:var(--orange);color:#fff;font-weight:700;font-size:12.5px;letter-spacing:.1em;text-transform:uppercase;padding:13px 26px;transition:all .2s}
+.btn:hover{background:#fff;color:var(--bg)}
+.btn.ghost{background:transparent;border:1px solid var(--line);color:var(--txt)}
+.btn.ghost:hover{border-color:var(--orange);color:var(--orange);background:transparent}
+
+.hero{position:relative;min-height:88vh;display:flex;align-items:flex-end;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:url('/assets/img/home-banner.jpg') center/cover;filter:grayscale(.6) brightness(.38)}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(90% 70% at 15% 100%, rgba(224,89,15,.38), transparent 60%),linear-gradient(transparent 30%, rgba(11,12,14,.9))}
+.hero .wrap{position:relative;z-index:2;padding-bottom:9vh;width:100%}
+.eyebrow{display:flex;gap:12px;align-items:center;font-size:11.5px;font-weight:700;letter-spacing:.26em;text-transform:uppercase;color:var(--amber)}
+.eyebrow::before{content:"";width:34px;height:2px;background:var(--orange)}
+.hero h1{font-size:clamp(3.2rem,8vw,7.4rem);color:#fff;margin:24px 0 18px;max-width:11em}
+.hero h1 .o{color:var(--orange)}
+.hero p{max-width:34em;color:var(--mut);font-size:15px;line-height:1.65;margin-bottom:34px}
+.hero-actions{display:flex;gap:14px;flex-wrap:wrap}
+
+.ticker{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--panel)}
+.ticker .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:2vw;padding:34px 4.5vw}
+.tick .disp{font-size:clamp(1.8rem,3.2vw,2.8rem);color:#fff}
+.tick .disp em{font-style:normal;color:var(--orange)}
+.tick p{font-size:12.5px;color:var(--mut);margin-top:6px}
+
+.services{padding:120px 0}
+h2.disp{font-size:clamp(2.4rem,5vw,4.4rem);color:#fff}
+.sec-head{margin-bottom:50px;display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap}
+.svc-rows{border-top:1px solid var(--line)}
+.svc-row{display:grid;grid-template-columns:64px 1fr auto;gap:18px;align-items:center;padding:24px 4px;border-bottom:1px solid var(--line);color:var(--txt);transition:all .15s}
+.svc-row .num{font-family:'Oswald';color:var(--mut);font-size:14px}
+.svc-row .name{font-family:'Oswald';font-weight:600;text-transform:uppercase;font-size:clamp(1.2rem,2.4vw,1.9rem);letter-spacing:.02em}
+.svc-row .arrow{color:var(--mut);font-size:20px;transition:all .15s}
+.svc-row:hover{padding-left:16px;color:var(--orange)}
+.svc-row:hover .arrow{color:var(--orange);transform:translateX(4px)}
+
+.feature{position:relative;overflow:hidden;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.feature .wrap{display:grid;grid-template-columns:1fr 1fr;min-height:60vh}
+.feat-copy{padding:10vh 4vw 10vh 0;display:flex;flex-direction:column;justify-content:center;gap:22px}
+.feat-copy p{color:var(--mut);font-size:15px;line-height:1.7;max-width:30em}
+.feat-img{position:relative}
+.feat-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:grayscale(1) brightness(.85)}
+.feat-img::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--bg),transparent 40%)}
+
+.cases{padding:120px 0}
+.case-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.case-card{background:var(--panel);border:1px solid var(--line);transition:border-color .2s}
+.case-card:hover{border-color:var(--orange)}
+.case-card img{width:100%;aspect-ratio:16/10;object-fit:cover;filter:grayscale(1) brightness(.8);transition:filter .25s}
+.case-card:hover img{filter:none}
+.case-card .pad{padding:22px}
+.case-card .stat-line{font-family:'Oswald';font-weight:600;text-transform:uppercase;color:var(--orange);font-size:1.5rem}
+.case-card .client{color:#fff;font-size:14px;font-weight:600;margin-top:4px}
+.case-foot{margin-top:36px}
+
+.logos{padding:0 0 120px}
+.logos .wrap{border:1px solid var(--line);background:var(--panel);display:flex;flex-wrap:wrap;justify-content:center;gap:40px;padding:40px 4.5vw;align-items:center}
+.logos img{height:38px;filter:grayscale(1) invert(.85) opacity(.65);transition:all .2s}
+.logos img:hover{filter:none;opacity:1;background:#fff;padding:2px}
+
+.cta{position:relative;padding:130px 0;text-align:center;overflow:hidden;border-top:1px solid var(--line)}
+.cta::before{content:"";position:absolute;inset:0;background:radial-gradient(60% 120% at 50% 130%, rgba(224,89,15,.5), transparent 70%)}
+.cta .wrap{position:relative}
+.cta h2{margin-bottom:30px}
+footer{border-top:1px solid var(--line);padding:48px 0;font-size:13px;color:var(--mut)}
+footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:center}
+footer img{height:38px}
+footer a:hover{color:#fff}
+
+@media(max-width:780px){
+ nav ul li:not(:last-child){display:none}
+ .ticker .wrap{grid-template-columns:1fr;gap:22px}
+ .feature .wrap{grid-template-columns:1fr}
+ .feat-img{min-height:38vh;order:-1}
+ .feat-copy{padding:48px 0}
+ .case-grid{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<div class="concept-tag">Concept <span>C — Night Shift</span></div>
+<header>
+  <nav>
+    <a href="/"><img src="/assets/logo-white.svg" alt="Holistic Fire Safety"></a>
+    <ul>
+      <li><a href="/services/">Services</a></li>
+      <li><a href="/case-studies/">Case Studies</a></li>
+      <li><a href="/testimonials.html">Testimonials</a></li>
+      <li><a href="/news/">News</a></li>
+      <li><a href="/about.html">About</a></li>
+      <li><a class="btn" href="/contact.html">Get in Touch</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <p class="eyebrow">Putting People First · Nationwide</p>
+    <h1 class="disp">Keeping communities <span class="o">safe and compliant</span></h1>
+    <p>Expert passive fire protection for social housing, local authorities, healthcare, education and workplaces across the UK.</p>
+    <div class="hero-actions">
+      <a class="btn" href="/contact.html">Book a Fire Risk Assessment</a>
+      <a class="btn ghost" href="/services/">Explore Our Services</a>
+    </div>
+  </div>
+</section>
+
+<section class="ticker">
+  <div class="wrap">
+    <div class="tick"><span class="disp"><em>Thousands</em></span><p>of properties protected each year</p></div>
+    <div class="tick"><span class="disp"><em>4,250+</em> inspections</span><p>fire doors checked for a single client</p></div>
+    <div class="tick"><span class="disp"><em>Nationwide</em></span><p>from our Lincolnshire &amp; Yorkshire base</p></div>
+  </div>
+</section>
+
+<section class="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 class="disp">What we do</h2>
+      <a class="btn ghost" href="/services/">All Services</a>
+    </div>
+    <div class="svc-rows">
+      <a class="svc-row" href="/services/fire-risk-assessments.html"><span class="num">01</span><span class="name">Fire Risk Assessments</span><span class="arrow">&rarr;</span></a>
+      <a class="svc-row" href="/services/fire-door-inspections.html"><span class="num">02</span><span class="name">Fire Door Inspections</span><span class="arrow">&rarr;</span></a>
+      <a class="svc-row" href="/services/fire-door-installation-remediation.html"><span class="num">03</span><span class="name">Fire Door Installation &amp; Remediation</span><span class="arrow">&rarr;</span></a>
+      <a class="svc-row" href="/services/fire-stopping-sealing.html"><span class="num">04</span><span class="name">Fire Stopping &amp; Sealing</span><span class="arrow">&rarr;</span></a>
+      <a class="svc-row" href="/services/compartmentation-surveys.html"><span class="num">05</span><span class="name">Compartmentation Surveys</span><span class="arrow">&rarr;</span></a>
+      <a class="svc-row" href="/services/fire-safety-consultancy.html"><span class="num">06</span><span class="name">Fire Safety Consultancy</span><span class="arrow">&rarr;</span></a>
+      <a class="svc-row" href="/services/reactive-works.html"><span class="num">07</span><span class="name">Reactive Works</span><span class="arrow">&rarr;</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="feature">
+  <div class="wrap">
+    <div class="feat-copy">
+      <p class="eyebrow">People First, Always</p>
+      <h2 class="disp">Protecting the people behind every front door</h2>
+      <p>Long-term partnerships with housing providers, councils and care organisations across the UK.</p>
+      <a class="btn ghost" href="/about.html" style="align-self:flex-start">About Us</a>
+    </div>
+    <div class="feat-img"><img src="/assets/img/home-family.jpg" alt="Residents kept safe in their homes"></div>
+  </div>
+</section>
+
+<section class="cases">
+  <div class="wrap">
+    <div class="sec-head"><h2 class="disp">Proven in the field</h2></div>
+    <div class="case-grid">
+      <a class="case-card" href="/case-studies/lhp-fire-door-installation.html"><img src="/assets/img/cs-lhp.jpg" alt=""><span class="pad"><span class="stat-line">390 doors</span><span class="client" style="display:block">Lincolnshire Housing Partnership</span></span></a>
+      <a class="case-card" href="/case-studies/hull-city-council-fire-risk-assessments.html"><img src="/assets/img/cs-hull-fra.jpg" alt=""><span class="pad"><span class="stat-line">23 high-rises</span><span class="client" style="display:block">Hull City Council</span></span></a>
+      <a class="case-card" href="/case-studies/silva-homes-consultancy.html"><img src="/assets/img/cs-silva.jpg" alt=""><span class="pad"><span class="stat-line">4,224 inspections</span><span class="client" style="display:block">Silva Homes</span></span></a>
+    </div>
+    <div class="case-foot"><a class="btn ghost" href="/case-studies/">All Case Studies</a></div>
+  </div>
+</section>
+
+<section class="logos">
+  <div class="wrap">
+    <img src="/assets/img/logo-lhp.jpg" alt="Lincolnshire Housing Partnership">
+    <img src="/assets/img/logo-hull-city-council.png" alt="Hull City Council">
+    <img src="/assets/img/logo-great-places.png" alt="Great Places">
+    <img src="/assets/img/logo-dimensions.jpg" alt="Dimensions">
+    <img src="/assets/img/logo-abri.png" alt="Abri">
+    <img src="/assets/img/logo-fortem.png" alt="Fortem">
+    <img src="/assets/img/logo-bassetlaw.jpg" alt="Bassetlaw District Council">
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2 class="disp">Let's make your communities<br>safe and compliant</h2>
+    <a class="btn" href="/contact.html">Get in Touch</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <img src="/assets/logo-white.svg" alt="Holistic Fire Safety">
+    <p>Unit 10B, Humber Bridge Ind Est, Harrier Road, Barton-Upon-Humber, DN18 5RP</p>
+    <p><a href="tel:01652317316">01652 317316</a> · <a href="mailto:customer@holisticfire.com">customer@holisticfire.com</a></p>
+  </div>
+</footer>
+</body>
+</html>

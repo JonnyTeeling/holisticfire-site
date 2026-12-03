@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Concept B — Editorial | Holistic Fire Safety</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&family=Archivo+Black&display=swap" rel="stylesheet">
+<style>
+:root{--orange:#E0590F;--ink:#101214;--paper:#FAFAF8;--line:#E3E3DF;--grey:#70757C}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Archivo',sans-serif;background:var(--paper);color:var(--ink);-webkit-font-smoothing:antialiased}
+.disp{font-family:'Archivo Black',sans-serif;text-transform:uppercase;line-height:.95;letter-spacing:-.01em}
+img{display:block}
+a{text-decoration:none;color:inherit}
+.wrap{max-width:1320px;margin:0 auto;padding:0 4vw}
+.concept-tag{position:fixed;bottom:16px;left:16px;z-index:99;background:var(--ink);color:#fff;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:8px 14px;border-radius:999px;opacity:.85}
+.concept-tag span{color:var(--orange)}
+
+header{background:var(--paper);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:50}
+nav{max-width:1320px;margin:0 auto;padding:16px 4vw;display:flex;justify-content:space-between;align-items:center}
+nav img{height:42px}
+nav ul{display:flex;gap:26px;list-style:none;align-items:center;font-size:14px;font-weight:600}
+nav ul a{padding-bottom:3px;border-bottom:2px solid transparent}
+nav ul a:hover{border-color:var(--orange)}
+.btn{display:inline-block;background:var(--ink);color:#fff;font-weight:700;font-size:13px;letter-spacing:.06em;text-transform:uppercase;padding:14px 26px;transition:background .2s}
+.btn:hover{background:var(--orange)}
+.btn.o{background:var(--orange)} .btn.o:hover{background:var(--ink)}
+
+.hero{padding:10vh 0 0}
+.hero .kick{display:flex;gap:14px;align-items:center;font-size:12px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--orange);margin-bottom:30px}
+.hero .kick::before{content:"";width:46px;height:3px;background:var(--orange)}
+.hero h1{font-size:clamp(3.4rem,9vw,8.5rem)}
+.hero h1 .o{color:var(--orange)}
+.hero-meta{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;margin:44px 0;flex-wrap:wrap}
+.hero-meta p{max-width:34em;font-size:16px;line-height:1.6;color:var(--grey);font-weight:500}
+.hero-photo{position:relative}
+.hero-photo img{width:100%;height:62vh;object-fit:cover}
+.hero-stats{position:absolute;right:4vw;bottom:-54px;background:var(--ink);color:#fff;display:flex}
+.hero-stats div{padding:26px 30px;border-left:1px solid rgba(255,255,255,.14)}
+.hero-stats div:first-child{border-left:none;background:var(--orange)}
+.hero-stats .disp{font-size:1.7rem}
+.hero-stats p{font-size:11.5px;color:#C9CDD2;margin-top:6px;max-width:12em}
+.hero-stats div:first-child p{color:#fff}
+
+.services{padding:160px 0 110px}
+.eyebrow{font-size:12px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--orange);margin-bottom:18px}
+h2.disp{font-size:clamp(2.4rem,5vw,4.2rem);margin-bottom:54px}
+.svc-grid{display:grid;grid-template-columns:repeat(2,1fr);border-top:1px solid var(--ink);border-left:1px solid var(--ink)}
+.svc-cell{border-right:1px solid var(--ink);border-bottom:1px solid var(--ink);padding:34px 30px;display:flex;flex-direction:column;gap:46px;transition:background .15s,color .15s}
+.svc-cell .num{font-family:'Archivo Black';color:var(--orange);font-size:14px}
+.svc-cell .name{font-family:'Archivo Black';text-transform:uppercase;font-size:clamp(1.15rem,2vw,1.6rem);line-height:1.05}
+.svc-cell:hover{background:var(--ink);color:#fff}
+
+.belief{background:var(--ink);color:#fff;padding:120px 0}
+.belief .wrap{display:grid;grid-template-columns:1fr 1fr;gap:6vw;align-items:center}
+.belief h2{color:#fff;margin:0}
+.belief h2 .o{color:var(--orange)}
+.belief img{width:100%;aspect-ratio:4/3;object-fit:cover;filter:grayscale(1)}
+.belief .side{display:flex;flex-direction:column;gap:26px}
+.belief p{color:#B9BEC4;font-size:15px;line-height:1.7}
+
+.cases{padding:110px 0}
+.case-list{border-top:1px solid var(--ink)}
+.case-row{display:grid;grid-template-columns:140px 1fr 1fr auto;gap:24px;align-items:center;padding:20px 0;border-bottom:1px solid var(--ink)}
+.case-row img{width:140px;height:92px;object-fit:cover;filter:grayscale(1);transition:filter .2s}
+.case-row:hover img{filter:none}
+.case-row .client{font-family:'Archivo Black';text-transform:uppercase;font-size:clamp(1rem,1.8vw,1.45rem)}
+.case-row .what{color:var(--grey);font-size:14px;font-weight:600}
+.case-row .arrow{font-size:24px;color:var(--orange)}
+.case-foot{margin-top:36px}
+
+.logos{padding:40px 0 110px}
+.logo-strip{display:flex;flex-wrap:wrap;gap:0;border:1px solid var(--line)}
+.logo-strip div{flex:1 1 14%;min-width:130px;display:flex;align-items:center;justify-content:center;padding:26px 18px;border-right:1px solid var(--line)}
+.logo-strip img{max-height:40px;max-width:100%;filter:grayscale(1);opacity:.65;transition:all .2s}
+.logo-strip div:hover img{filter:none;opacity:1}
+
+.cta{border-top:1px solid var(--line);padding:110px 0;text-align:center}
+.cta h2{margin-bottom:34px}
+.cta h2 .o{color:var(--orange)}
+footer{background:var(--ink);color:#9AA0A6;padding:50px 0;font-size:13px}
+footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:center}
+footer img{height:38px}
+footer a:hover{color:#fff}
+
+@media(max-width:780px){
+ nav ul li:not(:last-child){display:none}
+ .hero-stats{position:static;flex-direction:column;margin-top:0}
+ .hero-stats div{border-left:none;border-top:1px solid rgba(255,255,255,.14)}
+ .services{padding-top:90px}
+ .svc-grid{grid-template-columns:1fr}
+ .belief .wrap{grid-template-columns:1fr}
+ .case-row{grid-template-columns:90px 1fr auto}
+ .case-row .what{display:none}
+ .case-row img{width:90px;height:64px}
+}
+</style>
+</head>
+<body>
+<div class="concept-tag">Concept <span>B — Editorial</span></div>
+<header>
+  <nav>
+    <a href="/"><img src="/assets/logo-colour.svg" alt="Holistic Fire Safety"></a>
+    <ul>
+      <li><a href="/services/">Services</a></li>
+      <li><a href="/case-studies/">Case Studies</a></li>
+      <li><a href="/testimonials.html">Testimonials</a></li>
+      <li><a href="/news/">News</a></li>
+      <li><a href="/about.html">About</a></li>
+      <li><a class="btn o" href="/contact.html">Get in Touch</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <p class="kick">Putting People First · Nationwide</p>
+    <h1 class="disp">Keeping<br>communities<br><span class="o">safe &amp; compliant</span></h1>
+    <div class="hero-meta">
+      <p>Expert passive fire protection across the UK — social housing, local authorities, healthcare, education and workplaces.</p>
+      <a class="btn o" href="/contact.html">Book a Fire Risk Assessment</a>
+    </div>
+  </div>
+  <div class="hero-photo">
+    <img src="/assets/img/home-banner.jpg" alt="UK residential buildings protected by Holistic Fire Safety">
+    <div class="hero-stats">
+      <div><span class="disp">4,250+</span><p>fire door inspections, one client</p></div>
+      <div><span class="disp">1000s</span><p>of properties protected yearly</p></div>
+      <div><span class="disp">UK-wide</span><p>from Lincolnshire &amp; Yorkshire</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="services">
+  <div class="wrap">
+    <p class="eyebrow">What We Do</p>
+    <h2 class="disp">Seven services.<br>One standard.</h2>
+    <div class="svc-grid">
+      <a class="svc-cell" href="/services/fire-risk-assessments.html"><span class="num">01</span><span class="name">Fire Risk Assessments</span></a>
+      <a class="svc-cell" href="/services/fire-door-inspections.html"><span class="num">02</span><span class="name">Fire Door Inspections</span></a>
+      <a class="svc-cell" href="/services/fire-door-installation-remediation.html"><span class="num">03</span><span class="name">Fire Door Installation &amp; Remediation</span></a>
+      <a class="svc-cell" href="/services/fire-stopping-sealing.html"><span class="num">04</span><span class="name">Fire Stopping &amp; Sealing</span></a>
+      <a class="svc-cell" href="/services/compartmentation-surveys.html"><span class="num">05</span><span class="name">Compartmentation Surveys</span></a>
+      <a class="svc-cell" href="/services/fire-safety-consultancy.html"><span class="num">06</span><span class="name">Fire Safety Consultancy</span></a>
+      <a class="svc-cell" href="/services/reactive-works.html"><span class="num">07</span><span class="name">Reactive Works</span></a>
+      <a class="svc-cell" href="/services/" style="background:var(--orange);color:#fff"><span class="num" style="color:#fff">&rarr;</span><span class="name">All Services</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="belief">
+  <div class="wrap">
+    <div class="side">
+      <p class="eyebrow">People First, Always</p>
+      <h2 class="disp">Protecting the people behind <span class="o">every front door</span></h2>
+      <p>Long-term partnership with housing providers, councils and care organisations nationwide.</p>
+      <a class="btn o" href="/about.html" style="align-self:flex-start">About Us</a>
+    </div>
+    <img src="/assets/img/home-portrait.jpg" alt="Holistic Fire Safety — people first">
+  </div>
+</section>
+
+<section class="cases">
+  <div class="wrap">
+    <p class="eyebrow">Proven in the Field</p>
+    <h2 class="disp">Case studies</h2>
+    <div class="case-list">
+      <a class="case-row" href="/case-studies/lhp-fire-door-installation.html"><img src="/assets/img/cs-lhp.jpg" alt=""><span class="client">Lincolnshire Housing Partnership</span><span class="what">390 GRP doors installed · 470+ remediations</span><span class="arrow">&rarr;</span></a>
+      <a class="case-row" href="/case-studies/hull-city-council-fire-risk-assessments.html"><img src="/assets/img/cs-hull-fra.jpg" alt=""><span class="client">Hull City Council</span><span class="what">23 Type 4 FRAs · 915 fire stopping installations</span><span class="arrow">&rarr;</span></a>
+      <a class="case-row" href="/case-studies/silva-homes-consultancy.html"><img src="/assets/img/cs-silva.jpg" alt=""><span class="client">Silva Homes</span><span class="what">4,224 fire door inspections · trusted since 2021</span><span class="arrow">&rarr;</span></a>
+      <a class="case-row" href="/case-studies/great-places-fire-stopping.html"><img src="/assets/img/cs-great-places.jpg" alt=""><span class="client">Great Places</span><span class="what">300 new doors · 2,000+ FRA actions</span><span class="arrow">&rarr;</span></a>
+    </div>
+    <div class="case-foot"><a class="btn" href="/case-studies/">All Case Studies</a></div>
+  </div>
+</section>
+
+<section class="logos">
+  <div class="wrap">
+    <div class="logo-strip">
+      <div><img src="/assets/img/logo-lhp.jpg" alt="Lincolnshire Housing Partnership"></div>
+      <div><img src="/assets/img/logo-hull-city-council.png" alt="Hull City Council"></div>
+      <div><img src="/assets/img/logo-great-places.png" alt="Great Places"></div>
+      <div><img src="/assets/img/logo-dimensions.jpg" alt="Dimensions"></div>
+      <div><img src="/assets/img/logo-abri.png" alt="Abri"></div>
+      <div><img src="/assets/img/logo-fortem.png" alt="Fortem"></div>
+      <div><img src="/assets/img/logo-bassetlaw.jpg" alt="Bassetlaw District Council"></div>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2 class="disp">Let's make your communities<br><span class="o">safe and compliant</span></h2>
+    <a class="btn o" href="/contact.html">Get in Touch</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <img src="/assets/logo-white.svg" alt="Holistic Fire Safety">
+    <p>Unit 10B, Humber Bridge Ind Est, Harrier Road, Barton-Upon-Humber, DN18 5RP</p>
+    <p><a href="tel:01652317316">01652 317316</a> · <a href="mailto:customer@holisticfire.com">customer@holisticfire.com</a></p>
+  </div>
+</footer>
+</body>
+</html>
